@@ -23,8 +23,8 @@ const CONFIG = {
   ],
 
   /* ───────── COULEURS ───────── */
-  accent: "#ff3d6e",              // couleur du glow, de la barre de musique…
-  tint: "#1a0710",                // teinte du fond et des cartes (ex: "#0b1230" bleu nuit, "#0d0d0d" noir)
+  accent: "#ffffff",              // couleur du glow, de la barre de musique…
+  tint: "#0a0a0a",                // teinte du fond et des cartes (ex: "#0b1230" bleu nuit, "#0d0d0d" noir)
 
   /* ───────── FOND ───────── */
   background: "",                 // "bg.jpg" / ".gif" / ".mp4" — vide = fond dégradé animé
