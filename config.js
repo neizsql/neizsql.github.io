@@ -61,6 +61,7 @@ const CONFIG = {
   // Les paroles synchronisées sont récupérées automatiquement (lrclib.net) avec le titre + l'artiste.
   // Mets tes mp3 dans le repo. Laisse la liste vide [] pour cacher le lecteur.
   music: [
+    { file: "music/luther-amne.mp3", title: "Luther, amne", artist: "uet", cover: "music/luther-amne-cover.jpg" },
   ],
   musicVolume: 0.35,
 
