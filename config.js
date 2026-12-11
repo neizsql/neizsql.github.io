@@ -7,9 +7,9 @@
 const CONFIG = {
   /* ───────── PROFIL ───────── */
   name: "N e i Z",
-  avatar: "",                     // "avatar.png" dans le repo — vide = avatar Discord (si discordId) sinon initiale
+  avatar: "avatar.jpg",                     // "avatar.png" dans le repo — vide = avatar Discord (si discordId) sinon initiale
   banner: "",                     // "banner.jpg" / ".gif" / ".mp4" — vide = dégradé
-  enterText: "click to enter",     // texte de l'écran d'entrée
+  enterText: "N e i Z",     // texte de l'écran d'entrée
   bio: "creator of tryrain.fun",     // ligne principale
   tagline: "dev · design · 3D",   // petite ligne en italique sous la bio ("" pour cacher)
   location: "France",
@@ -28,12 +28,12 @@ const CONFIG = {
 
   /* ───────── FOND ───────── */
   background: "",                 // "bg.jpg" / ".gif" / ".mp4" — vide = fond dégradé animé
-  backgroundDim: 0.55,
+  backgroundDim: 0,
   backgroundBlur: 0,
 
   /* ───────── CARTES ───────── */
-  cardOpacity: 0.62,              // opacité des cartes (0 = transparentes, 1 = opaques)
-  cardBlur: 26,                   // flou derrière les cartes, en px
+  cardOpacity: 0,              // opacité des cartes (0 = transparentes, 1 = opaques)
+  cardBlur: 0,                   // flou derrière les cartes, en px
 
   /* ───────── LIENS (cartes en grille) ───────── */
   // icon : vide = logo du site automatique, "logo.png" = ton image,
@@ -61,7 +61,6 @@ const CONFIG = {
   // Les paroles synchronisées sont récupérées automatiquement (lrclib.net) avec le titre + l'artiste.
   // Mets tes mp3 dans le repo. Laisse la liste vide [] pour cacher le lecteur.
   music: [
-    // { file: "song.mp3", title: "It's ok I'm ok", artist: "Tate McRae", cover: "cover.jpg" },
   ],
   musicVolume: 0.35,
 
